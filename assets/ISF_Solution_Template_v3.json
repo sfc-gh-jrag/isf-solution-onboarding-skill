@@ -1,0 +1,1058 @@
+{
+  "_meta": {
+    "template_version": "3.1.0",
+    "template_type": "solution_single",
+    "schema": "ISF Solution Template",
+    "workspace_id": "NEW",
+    "industry_id": null,
+    "generated": "2026-03-12T04:30:26.355Z",
+    "version_info": {
+      "major": 3,
+      "minor": 0,
+      "patch": 0,
+      "changelog": [
+        "3.0.0 - Added comprehensive field-level AI/Human instructions",
+        "3.0.0 - Added support for custom personas (non-core personas)",
+        "3.0.0 - Added industry perspectives for core personas",
+        "3.0.0 - Required 5 complete journey stages with all fields",
+        "3.0.0 - Added multiple demo assets, accelerators, and additional assets examples",
+        "2.0.0 - Added persona journeys with 4-5 stages requirement",
+        "2.0.0 - Added solution accelerators (Code Asset, Framework, Best Practice Guide)",
+        "1.0.0 - Initial solution template"
+      ]
+    },
+    "instructions": {
+      "overview": [
+        "=== ISF SOLUTION TEMPLATE v3.0 ===",
+        "This template creates a SINGLE solution workspace with all components.",
+        "Use this with AI tools (Glean, ChatGPT, Claude) or fill manually.",
+        "The template supports: Solution details, Personas (core + custom), Use Cases,",
+        "Pain Points, Demos, Accelerators, Journeys, Customer Stories, and Additional Assets."
+      ],
+      "for_ai": [
+        "=== INSTRUCTIONS FOR AI ===",
+        "",
+        "ROLE: You are a Snowflake Solution Architect creating comprehensive industry solution content.",
+        "",
+        "QUALITY STANDARDS - For EVERY field, you MUST provide:",
+        "1. SPECIFIC DETAILS - No vague statements. Include exact numbers, percentages, timeframes.",
+        "2. INDUSTRY CONTEXT - Reference real industry challenges, regulations, and practices.",
+        "3. SNOWFLAKE RELEVANCE - Connect to specific Snowflake capabilities where appropriate.",
+        "4. ACTIONABLE CONTENT - Each field should enable immediate use in sales/customer conversations.",
+        "",
+        "CONTENT REQUIREMENTS:",
+        "- DESCRIPTIONS: Minimum 2-3 sentences with specific value proposition",
+        "- METRICS: Always include quantified outcomes (%, $, time savings)",
+        "- LISTS: Provide at least 3-5 items per list field",
+        "- NAMES: Use professional, descriptive names (not generic placeholders)",
+        "",
+        "BULLET/LIST FIELD FORMATTING (CRITICAL):",
+        "- Use SEMICOLONS (;) to separate list items - this is the required delimiter",
+        "- Each bullet item should be 10-80 characters (concise phrases, NOT full sentences)",
+        "- Aim for 3-7 items per list field",
+        "- Example format: 'Reduce costs by 30%; Improve data freshness; Enable real-time insights'",
+        "- DO NOT use full sentences, paragraphs, or complex descriptions as bullet items",
+        "- DO NOT use commas, newlines, or bullet characters (•) as delimiters",
+        "- Fields requiring this format: businessChallenges, successMetrics, differentiators,",
+        "  intendedOutcomes, discoveryQuestions, quantifiedOutcomes, impactedMetrics,",
+        "  signalsVerbatims, goalsKPIs, topConcerns, jobs_to_be_done, measuring_success",
+        "",
+        "PERSONA REQUIREMENTS - ALL PERSONAS NEED CONTENT:",
+        "⚠️ EVERY persona MUST have solution_context filled - DO NOT leave empty!",
+        "- Include 3-5 personas (mix of Executive, Decision Maker, Practitioner)",
+        "- At least 1 persona should be PRIMARY (key buyer/champion)",
+        "- You CAN create custom personas not in corePersonas list (set is_custom=true)",
+        "- Add ONE industry_perspective for the SOLUTION'S INDUSTRY ONLY",
+        "- The industry_id in perspectives MUST match the solution's industryId",
+        "- solution_context REQUIRED for ALL personas (primary AND secondary):",
+        "  - core_problem: REQUIRED - Specific problem they face",
+        "  - what_we_solve_for: REQUIRED - Tangible outcome with quantification",
+        "  - jobs_to_be_done: REQUIRED - 3-5 specific tasks",
+        "  - measuring_success: REQUIRED - KPIs they use",
+        "",
+        "JOURNEY REQUIREMENTS - MANDATORY:",
+        "⚠️ DO NOT leave journeys array empty - this is REQUIRED content",
+        "- Create at least 1 journey per primary persona",
+        "- MUST have exactly 5 stages per journey",
+        "- ALL stage fields are REQUIRED - do not leave any blank",
+        "",
+        "CUSTOMER STORIES REQUIREMENTS - MANDATORY:",
+        "⚠️ DO NOT leave stories array empty - this is REQUIRED content",
+        "- Include 2-3 comprehensive customer stories per solution",
+        "- Stories can be anonymized but must have detailed narrative",
+        "- Include quantified outcomes and lessons learned",
+        "",
+        "⚠️ UNIQUE STORIES REQUIREMENT:",
+        "- Stories should be SPECIFIC to this solution's use case",
+        "- If creating multiple solutions, use DIFFERENT customer stories for each",
+        "- Only reuse stories across solutions if that's genuinely all you have",
+        "- Prefer anonymized stories (e.g., 'Fortune 500 Retailer') to enable unique examples",
+        "",
+        "PAIN POINTS: Each pain must have real business impact with metrics",
+        "USE CASES: Include complete sales enablement content (hooks, questions, stories)",
+        "DEMOS: Provide 2-4 demo assets with working URLs if available",
+        "ACCELERATORS: Include at least 1 of each type (Code, Framework, Guide)",
+        "STORIES: Include 2-3 COMPREHENSIVE customer stories (see detailed requirements below)",
+        "ASSETS: Include 3-5 additional supporting resources",
+        "",
+        "CUSTOMER STORY REQUIREMENTS (DETAILED):",
+        "- businessChallenges: MINIMUM 200 characters - describe 3-5 specific challenges with quantified impact",
+        "- solutionApproach: 3-5 sentences on HOW they implemented Snowflake",
+        "- narrative: MINIMUM 300 characters - tell the full transformation story (5-8 sentences)",
+        "- outcomes: 5-7 QUANTIFIED results with before/after comparisons",
+        "- quotable: Include a compelling customer quote",
+        "- lessonsLearned: 2-3 key takeaways from the implementation"
+      ],
+      "for_humans": [
+        "=== INSTRUCTIONS FOR HUMANS ===",
+        "",
+        "HOW TO USE THIS TEMPLATE:",
+        "1. Review the _reference section for valid dropdown values",
+        "2. Replace ALL [REPLACE] placeholders with your actual content",
+        "3. Delete ALL [EXAMPLE] entries and create your own",
+        "4. Add/remove items from arrays as needed",
+        "5. Save as .json file and upload via Solution Workbench",
+        "",
+        "QUALITY CHECKLIST:",
+        "□ Solution has clear value proposition and industry context",
+        "⚠️ □ ALL personas (primary AND secondary) have solution_context filled - NOT empty!",
+        "□ At least 2 use cases with complete sales enablement fields",
+        "□ At least 3 pain points with severity and business impact",
+        "□ At least 2 demos with working URLs",
+        "□ At least 2 accelerators (quickstarts, guides, frameworks)",
+        "⚠️ □ At least 1 persona journey with 5 complete stages - REQUIRED, NOT OPTIONAL",
+        "⚠️ □ At least 2-3 customer stories (can be anonymized) - REQUIRED, NOT OPTIONAL",
+        "□ At least 3 additional assets (videos, docs, blogs)",
+        "",
+        "TIPS:",
+        "- Use actual line breaks in strings (not \\n)",
+        "- Arrays can have unlimited items",
+        "- Custom personas: set is_custom=true and provide full details",
+        "- Industry perspectives: add to any persona for industry-specific context",
+        "",
+        "BULLET/LIST FIELD FORMATTING:",
+        "- Use SEMICOLONS (;) to separate list items - this is REQUIRED",
+        "- Keep each item concise: 10-80 characters per bullet",
+        "- Aim for 3-7 items per list field",
+        "- Example: 'Reduce costs by 30%; Improve efficiency; Enable real-time insights'",
+        "- DO NOT use full sentences or paragraphs as bullet items",
+        "- Applies to: businessChallenges, successMetrics, differentiators, etc."
+      ]
+    }
+  },
+  "_reference": {
+    "industries": {
+      "IND-FSI": "Financial Services - Banks, Insurance, Capital Markets, Payments",
+      "IND-HLS": "Healthcare & Life Sciences - Providers, Payers, Pharma, Life Sciences",
+      "IND-MFG": "Manufacturing - Discrete, Process, Industrial Equipment",
+      "IND-MED": "Media, Advertising & Entertainment - Publishers, Streaming, Gaming, AdTech",
+      "IND-RET": "Retail & Consumer Goods - Retailers, CPG, E-commerce, Grocery",
+      "IND-TECH": "Technology - SaaS, Cybersecurity, AI/ML, DevTools, Enterprise Software",
+      "IND-TEL": "Telecommunications - Carriers, Cable, Internet, Network Infrastructure",
+      "IND-PUB": "Public Sector - Government, Education, Non-profit",
+      "IND-TRV": "Travel & Hospitality - Airlines, Hotels, Restaurants, Tourism"
+    },
+    "maturityLevels": {
+      "L1 Emerging": "Early-stage solution with limited customer deployments, experimental",
+      "L2 Validated": "Proven solution with multiple successful customer implementations",
+      "L3 Foundational": "Mature, foundational solution with broad market adoption and references"
+    },
+    "painSeverity": {
+      "Critical": "Business-stopping issue causing major revenue/operational impact",
+      "High": "Significant impact on efficiency, costs, or customer satisfaction",
+      "Medium": "Moderate impact, workarounds exist but cause friction",
+      "Low": "Minor inconvenience, nice-to-fix but not urgent"
+    },
+    "painFrequency": {
+      "Very Common": "Affects 80%+ of companies in this industry",
+      "Common": "Affects 50-80% of companies",
+      "Occasional": "Affects 20-50% of companies",
+      "Rare": "Affects <20% of companies"
+    },
+    "assetTypes": [
+      "Demo / Walkthrough - Interactive product demonstration",
+      "Video - Recorded presentation, tutorial, or testimonial",
+      "Blog Post - Published article or thought leadership",
+      "Documentation - Technical or user documentation",
+      "Code Sample - Example code, scripts, or notebooks",
+      "Reference Architecture - Technical architecture diagram and description",
+      "Partner Resource - Content from SI or ISV partners",
+      "Webinar - Recorded or live presentation",
+      "Case Study - Customer success story document",
+      "White Paper - In-depth technical or business content"
+    ],
+    "demoTypes": [
+      "Demo/Walkthrough - Click-through or interactive demo",
+      "Video - Screen recording or presentation",
+      "Code Sample - GitHub repo, notebook, or script",
+      "Streamlit App - Interactive Streamlit application",
+      "Notebook - Jupyter or Snowflake notebook",
+      "Live Demo - Environment requiring login/setup"
+    ],
+    "acceleratorTypes": {
+      "ACC-CODE": "Code Asset - Quickstarts, code samples, reference implementations, notebooks",
+      "ACC-FRAMEWORK": "Framework / Playbook - Implementation guides, methodologies, project plans",
+      "ACC-GUIDE": "Best Practice Guide - Documentation, architecture patterns, how-to guides"
+    },
+    "corePersonas": [
+      "Chief Executive Officer",
+      "Chief Financial Officer",
+      "Chief Information Officer",
+      "Chief Information Security Officer",
+      "Chief Data Officer",
+      "Chief Marketing Officer",
+      "Chief Revenue Officer",
+      "Chief Operations Officer",
+      "VP / Head of Data & Analytics",
+      "VP / Head of Platform Engineering",
+      "VP / Head of IT",
+      "Director of Data Governance",
+      "Director of BI / Analytics",
+      "Director of Security Architecture",
+      "Director of Engineering",
+      "Data Architect",
+      "Data Engineer",
+      "Machine Learning Engineer",
+      "Data Scientist",
+      "BI Developer",
+      "Data Analyst / Business Analyst",
+      "Product Manager (Data-powered Products)",
+      "Finance Analyst / FP&A",
+      "Marketing / RevOps Analyst",
+      "Application Developer",
+      "Solutions Architect",
+      "Security Engineer"
+    ],
+    "personaTypes": {
+      "Executive Buyer": "C-level and VP executives who approve and sponsor initiatives",
+      "Decision Maker": "Directors and senior managers who evaluate and select solutions",
+      "Practitioner": "Technical and business professionals who implement and use solutions",
+      "End User / Customer": "Day-to-day users and external customers who interact with solutions"
+    },
+    "platformFeatures": [
+      "Dynamic Tables - Automated data transformation pipelines",
+      "Snowpipe Streaming - Real-time data ingestion",
+      "Cortex AI - AI/ML services including LLMs and predictions",
+      "Snowpark ML - Machine learning development and deployment",
+      "Streamlit in Snowflake - Interactive data applications",
+      "Native Apps - Distributable Snowflake applications",
+      "Data Sharing - Zero-copy data collaboration",
+      "Data Clean Rooms - Privacy-safe data collaboration",
+      "Universal Search - Semantic search across all data",
+      "Document AI - Extract insights from unstructured documents",
+      "Snowpark - Python/Java/Scala data processing",
+      "Time Travel - Historical data access and recovery",
+      "Fail-safe - Data protection and disaster recovery",
+      "Streams - Change data capture",
+      "Tasks - Scheduled job execution",
+      "External Functions - Call external APIs",
+      "Iceberg Tables - Open table format support",
+      "Apache Polaris - Open catalog for Iceberg",
+      "Horizon - Unified data governance"
+    ],
+    "journeyStageFields": {
+      "_description": "ALL fields are REQUIRED for each stage. Do not leave any blank.",
+      "step_order": "REQUIRED - Number 1-5 indicating stage sequence",
+      "step_touchpoint": "REQUIRED - Key interaction point or milestone (e.g., 'Initial Discovery Call', 'Technical Deep Dive')",
+      "moment_that_matters": "REQUIRED - The critical realization or turning point in this stage",
+      "moment_of_insight": "REQUIRED - What insights or understanding does the persona gain",
+      "moment_of_action": "REQUIRED - What specific action does the persona take",
+      "system_tool": "REQUIRED - What Snowflake product/feature or system is used",
+      "emotion_motivation": "REQUIRED - Emotional state or driving motivation at this stage",
+      "success_metric_kpi": "REQUIRED - How success is measured at this stage",
+      "demo_visual": "REQUIRED - Demo, screenshot, or visual element that supports this stage"
+    }
+  },
+  "_field_instructions": {
+    "_description": "Detailed guidance for every field in this template. AI and humans should reference this.",
+    "solution": {
+      "positioning": {
+        "name": {
+          "description": "Solution name - clear, descriptive, professional",
+          "ai_prompt": "Create a professional solution name that clearly indicates the business capability and value (e.g., 'Unified Customer 360 Platform', 'Real-Time Fraud Detection Engine')",
+          "human_guidance": "Use a name that would resonate with executives - clear, benefit-focused, not too technical",
+          "example": "Intelligent Supply Chain Visibility Platform"
+        },
+        "industryId": {
+          "description": "Primary industry this solution targets",
+          "ai_prompt": "Select the most appropriate industry from _reference.industries based on the use cases and personas",
+          "human_guidance": "Choose from the industry codes in _reference section (e.g., IND-RET, IND-FSI)"
+        },
+        "maturityLevel": {
+          "description": "Solution maturity - how proven and deployed is this",
+          "ai_prompt": "Assess maturity based on: L1=experimental/few customers, L2=proven/multiple deployments, L3=industry standard/many references",
+          "human_guidance": "Be honest about maturity - L3 requires significant customer evidence"
+        },
+        "description": {
+          "description": "2-4 sentence overview of what the solution does and why it matters",
+          "ai_prompt": "Write a compelling description that explains: 1) What the solution does, 2) The business problem it solves, 3) The key differentiator. Use industry-specific language.",
+          "human_guidance": "This is your elevator pitch. Make it clear what the solution delivers and why someone should care.",
+          "min_length": "100 characters",
+          "example": "A unified data platform that consolidates customer interactions across all channels into a single, real-time view. Enables personalized experiences at scale while ensuring compliance with privacy regulations. Leverages Snowflake's native AI capabilities to predict customer behavior and automate engagement decisions."
+        },
+        "valueProposition": {
+          "description": "Clear statement of business value delivered - quantified outcomes",
+          "ai_prompt": "Create a value proposition with specific metrics: revenue increase %, cost reduction %, time savings, efficiency gains. Reference industry benchmarks where possible.",
+          "human_guidance": "Include at least 2-3 quantified benefits. Use real customer results if available.",
+          "example": "Reduce customer churn by 25% through predictive analytics. Increase marketing ROI by 40% with AI-powered personalization. Cut data integration costs by 60% by eliminating point-to-point connections."
+        },
+        "industryPov": {
+          "description": "Snowflake's strategic perspective on this industry challenge",
+          "ai_prompt": "Write from Snowflake's perspective: What industry trends make this solution critical now? What's the market opportunity? Why is Snowflake uniquely positioned?",
+          "human_guidance": "This should sound like a thought leadership piece - strategic, forward-looking, connecting industry trends to Snowflake's capabilities.",
+          "example": "The retail industry is undergoing a fundamental transformation as consumers demand seamless experiences across physical and digital channels. Traditional CDPs and data warehouses can't keep pace with the volume and velocity of customer data. Snowflake's unified platform enables retailers to build a true Customer 360 without the complexity and cost of maintaining separate systems for analytics, ML, and data sharing."
+        },
+        "businessChallenges": {
+          "description": "Top 3-5 business challenges this solution addresses",
+          "ai_prompt": "List specific, measurable business challenges faced by the target industry. Each should be quantifiable and directly addressable by this solution.",
+          "human_guidance": "Use industry language. These should resonate with executives and practitioners alike.",
+          "example": "Fragmented customer data across 15+ systems prevents unified view; Manual data integration taking 6+ months per new source; Unable to comply with CCPA/GDPR data access requests within required timeframes; Marketing campaigns have <5% response rate due to poor targeting"
+        },
+        "successMetrics": {
+          "description": "How customers measure success with this solution",
+          "ai_prompt": "List 5-7 specific KPIs that customers would track. Include a mix of technical metrics (latency, accuracy) and business metrics (revenue, cost, satisfaction).",
+          "human_guidance": "These are the metrics you'd include in a business case or ROI analysis.",
+          "example": "Customer 360 profile completeness >95%; Real-time data latency <1 second; Campaign response rate improvement >30%; Time-to-insight reduction from days to hours; Customer churn reduction >20%; Marketing ROI improvement >40%"
+        },
+        "coexistStrategy": {
+          "description": "How Snowflake coexists with existing customer systems",
+          "ai_prompt": "Describe integration patterns that allow Snowflake to add value without replacing existing investments. Focus on data sharing, APIs, and connectors.",
+          "human_guidance": "This addresses the 'rip and replace' objection. Show how Snowflake enhances existing stack.",
+          "example": "Layer semantic models over existing CRM and marketing systems; Publish curated data products via Snowflake Data Sharing; Connect to operational systems via REST APIs and Kafka connectors; Provide unified analytics without moving data from source systems"
+        },
+        "replaceStrategy": {
+          "description": "What legacy systems/approaches Snowflake can replace",
+          "ai_prompt": "Identify specific systems or approaches that Snowflake consolidates or replaces. Be specific about the technology categories.",
+          "human_guidance": "Be strategic here - focus on systems where Snowflake clearly wins.",
+          "example": "Consolidate legacy data warehouses (Teradata, Netezza, Oracle) onto single platform; Replace point-to-point ETL tools with Snowpipe and Streams; Eliminate separate ML/analytics platforms; Retire legacy CDPs and DMPs"
+        },
+        "rationalizeStrategy": {
+          "description": "How Snowflake helps consolidate and simplify the data stack",
+          "ai_prompt": "Describe simplification benefits: fewer tools, reduced complexity, lower TCO. Include specific categories of tools being consolidated.",
+          "human_guidance": "Focus on operational simplification and cost reduction.",
+          "example": "Converge multiple data copies to single source of truth; Consolidate ETL/ELT pipelines on Snowpark; Eliminate redundant BI semantic layers; Reduce data engineering tool sprawl from 10+ tools to 3"
+        },
+        "platformCapabilities": {
+          "description": "Core Snowflake platform capabilities leveraged",
+          "ai_prompt": "List specific Snowflake technical capabilities used by this solution. Reference actual product features.",
+          "human_guidance": "Use official Snowflake terminology from product documentation.",
+          "example": "Virtual Warehouses for elastic compute; Dynamic Tables for incremental processing; Streams and Tasks for CDC; Secure Data Sharing for partner collaboration; Horizon for governance; Time Travel for data versioning; Iceberg Tables for open formats"
+        },
+        "snowflakeProducts": {
+          "description": "Specific Snowflake products and SKUs used",
+          "ai_prompt": "List the Snowflake products required for this solution. Be specific about which Cortex capabilities, apps, etc.",
+          "human_guidance": "These should be products that could appear on a customer order.",
+          "example": "Cortex AI (LLM Functions, ML Functions); Snowpark ML; Streamlit in Snowflake; Native Apps; Document AI; Snowflake Marketplace; Data Clean Rooms"
+        },
+        "typicalIntegrations": {
+          "description": "Common third-party systems this solution integrates with",
+          "ai_prompt": "List industry-specific systems that customers typically need to integrate. Include vendor names and system types.",
+          "human_guidance": "These are the systems you'd expect to see in a typical customer environment.",
+          "example": "Salesforce CRM; Adobe Experience Platform; Shopify/BigCommerce; SAP ERP; Oracle NetSuite; Klaviyo/Braze; Google Analytics 360; Meta/Google Ads; Segment CDP"
+        },
+        "differentiators": {
+          "description": "What makes Snowflake's approach unique",
+          "ai_prompt": "List 4-6 specific technical and business differentiators vs. alternatives. Each should be defensible and verifiable.",
+          "human_guidance": "These are competitive talking points. Focus on what's truly unique to Snowflake.",
+          "example": "Single platform for data warehouse, data lake, and data sharing; Native AI/ML without data movement; Near-zero administration with automatic scaling; Secure collaboration without data copies; Cross-cloud deployment flexibility; Consumption-based pricing with no upfront commitment"
+        },
+        "platformCompetitors": {
+          "description": "Primary competitive alternatives customers evaluate",
+          "ai_prompt": "List the most common alternatives customers consider. Include cloud vendors, specialized vendors, and DIY approaches.",
+          "human_guidance": "Be comprehensive but focus on real competitive scenarios.",
+          "example": "Databricks Lakehouse; AWS Redshift + SageMaker; Google BigQuery + Vertex AI; Azure Synapse + Azure ML; Traditional CDPs (Segment, mParticle); Point solutions (Amplitude, Mixpanel)"
+        },
+        "snowflakeAdvantage": {
+          "description": "Why Snowflake wins against these competitors",
+          "ai_prompt": "Articulate the key reasons Snowflake wins competitive deals. Focus on TCO, simplicity, performance, and data sharing.",
+          "human_guidance": "These are your competitive battle card talking points.",
+          "example": "Snowflake wins on: Total cost of ownership (40% lower than Databricks for analytics workloads); Time to value (weeks vs months for competitive alternatives); Simplicity (no infrastructure management, automatic optimization); Data collaboration (native sharing without data movement); Governance (unified security and compliance across all workloads)"
+        }
+      }
+    },
+    "personas": {
+      "_description": "Add 3-5 personas. Mix of Executive, Decision Maker, and Practitioner. At least 1 PRIMARY.",
+      "persona_name": {
+        "ai_prompt": "Use name from corePersonas list OR create a custom persona specific to this industry (set is_custom=true)",
+        "human_guidance": "Core personas link to existing content. Custom personas require all fields completed."
+      },
+      "is_custom": {
+        "ai_prompt": "Set to true only if creating a persona not in the corePersonas list",
+        "human_guidance": "Leave false or omit for core personas"
+      },
+      "primary": {
+        "ai_prompt": "Set true for the 1-2 personas who are key buyers or champions",
+        "human_guidance": "Primary personas appear more prominently in the UI"
+      },
+      "persona_type": {
+        "ai_prompt": "For custom personas only. Use exact value: Executive Buyer, Decision Maker, Practitioner, or End User / Customer",
+        "human_guidance": "Required for custom personas, determines their categorization"
+      },
+      "solution_context": {
+        "core_problem": {
+          "ai_prompt": "What specific, measurable problem does this persona face that this solution solves? Be precise.",
+          "example": "Unable to get a complete view of customer interactions - data spread across 15+ systems takes 3+ weeks to consolidate for analysis"
+        },
+        "what_we_solve_for": {
+          "ai_prompt": "What tangible capability or outcome does this solution deliver for this persona? Quantify where possible.",
+          "example": "Real-time unified customer profile with <1 second latency, enabling instant personalization and 360-degree visibility"
+        },
+        "jobs_to_be_done": {
+          "ai_prompt": "List 3-5 specific tasks or jobs this persona can accomplish with this solution. Action-oriented.",
+          "example": "Build customer segments in minutes not weeks; Analyze campaign performance in real-time; Create predictive models without data science team; Share customer insights with partners securely"
+        },
+        "measuring_success": {
+          "ai_prompt": "How does this persona measure whether the solution is working? List specific KPIs they would track.",
+          "example": "Customer profile completeness >95%; Segment creation time <1 hour; Campaign ROI improvement >30%; Partner data sharing setup time <1 day"
+        }
+      },
+      "industry_perspectives": {
+        "_description": "Add ONE industry perspective for the SOLUTION'S INDUSTRY ONLY. The industry_id MUST match the solution's industryId.",
+        "_important": "This is NOT for multiple industries - only for the specific industry this solution targets.",
+        "industry_id": {
+          "ai_prompt": "MUST match the solution's industryId exactly (e.g., if solution.positioning.industryId is IND-RET, use IND-RET here)",
+          "human_guidance": "Use the same IND-XXX as your solution - this provides industry context for a core persona"
+        },
+        "role_influence": {
+          "ai_prompt": "How does this persona specifically operate in THIS industry? What's their sphere of influence in this context?",
+          "example": "In retail, the CMO has direct P&L ownership and drives technology decisions that impact customer experience across all channels - from e-commerce to in-store to mobile app"
+        },
+        "responsibilities": {
+          "ai_prompt": "Responsibilities specific to THIS industry beyond the baseline persona definition",
+          "example": "Drive omnichannel marketing strategy; Own customer acquisition and retention metrics across all channels; Manage $50M+ marketing technology budget; Ensure brand consistency across 2,000+ stores"
+        },
+        "top_concerns": {
+          "ai_prompt": "Challenges specific to THIS industry for this persona",
+          "example": "Customer privacy compliance (CCPA, state laws); Rising customer acquisition costs; Attribution across online/offline channels; Competition from digital-native brands; Unified customer experience across channels"
+        },
+        "goals_kpis": {
+          "ai_prompt": "Metrics specific to THIS industry that this persona is measured on",
+          "example": "Customer lifetime value growth >15% YoY; Customer acquisition cost <$50; Marketing-attributed revenue >40% of total; NPS improvement quarter-over-quarter; Cross-channel conversion rate"
+        }
+      },
+      "custom_persona_fields": {
+        "_description": "These fields are REQUIRED if is_custom=true",
+        "role_description": {
+          "ai_prompt": "Full description of this custom persona's role and responsibilities",
+          "example": "Senior leader responsible for all customer data strategy, including governance, privacy, and monetization. Reports to CIO or CDO."
+        },
+        "key_responsibilities": {
+          "ai_prompt": "List 5-7 key responsibilities for this custom persona",
+          "example": "Define customer data strategy; Ensure privacy compliance; Enable customer analytics; Manage data partnerships; Oversee data quality"
+        },
+        "decision_factors": {
+          "ai_prompt": "What factors influence this persona's purchasing decisions?",
+          "example": "ROI within 12 months; Integration with existing stack; Compliance certifications; Vendor stability and support; Internal team skill availability"
+        },
+        "icon_name": {
+          "ai_prompt": "Lucide icon name for UI display (e.g., User, Building, Database)",
+          "human_guidance": "See lucide.dev for available icons"
+        }
+      }
+    },
+    "useCases": {
+      "_description": "Add 2-5 use cases. Each should have complete sales enablement content.",
+      "name": {
+        "ai_prompt": "Action-oriented use case name describing the capability (e.g., 'Real-Time Customer Segmentation', 'Predictive Churn Prevention')",
+        "human_guidance": "Should be understandable by a business user, not just technical"
+      },
+      "maturityLevel": {
+        "ai_prompt": "Use case-specific maturity. May differ from overall solution maturity.",
+        "human_guidance": "A mature solution may have emerging use cases"
+      },
+      "description": {
+        "ai_prompt": "2-3 sentence description of what this use case enables and why it matters. Include quantified impact.",
+        "min_length": "100 characters",
+        "example": "Enable marketing teams to build sophisticated customer segments using ML-powered lookalike modeling and real-time behavioral signals. Reduces segment creation from weeks to minutes while improving targeting accuracy by 40%."
+      },
+      "intendedOutcomes": {
+        "ai_prompt": "List 3-5 specific business outcomes this use case delivers. Each should be measurable.",
+        "example": "Increase campaign response rates by 30%; Reduce customer acquisition cost by 25%; Enable real-time personalization at scale; Improve cross-sell/upsell conversion by 20%"
+      },
+      "successMetrics": {
+        "ai_prompt": "Quantified metrics with specific targets. Mix of leading and lagging indicators.",
+        "example": "Segment creation time <30 minutes; Campaign ROAS >4x; Customer targeting accuracy >85%; A/B test velocity >10 tests/week"
+      },
+      "typicalIntegrations": {
+        "ai_prompt": "Systems commonly integrated for this use case. Be specific with vendor names.",
+        "example": "Salesforce Marketing Cloud; Adobe Campaign; Braze/Iterable; Google Ads; Meta Ads Manager; Segment (source); Klaviyo"
+      },
+      "openingHook": {
+        "ai_prompt": "15-second attention-grabbing statement or question for sales conversations. Make it provocative.",
+        "example": "What if you could identify your highest-value customers and reach them with personalized offers in real-time, before your competitors do?"
+      },
+      "discoveryQuestions": {
+        "ai_prompt": "5-7 discovery questions to uncover customer pain and qualify opportunity. Progress from general to specific.",
+        "example": "How long does it take to build a new customer segment today?; What percentage of your segments are based on real-time behavioral data?; How do you measure the effectiveness of your targeting?; What's your current customer acquisition cost?; How many campaigns do you run that use predictive models?"
+      },
+      "quantifiedOutcomes": {
+        "ai_prompt": "Specific metrics achieved by customers. Use real results where possible, industry benchmarks otherwise.",
+        "example": "Segment creation: 3 weeks → 30 minutes; Campaign ROAS: 2x → 5x; Customer acquisition cost: -35%; Email open rates: +45%; Conversion rates: +28%"
+      },
+      "customerStory": {
+        "ai_prompt": "Brief narrative (3-5 sentences) about a customer success with this use case. Can be anonymized.",
+        "example": "A leading specialty retailer struggled with segment creation taking 3+ weeks and campaigns that felt generic to customers. After implementing real-time segmentation on Snowflake, they reduced segment creation to under 30 minutes and saw a 45% increase in email engagement. The marketing team now runs 10x more targeted campaigns with a 35% reduction in customer acquisition cost."
+      },
+      "expandPaths": {
+        "ai_prompt": "Natural progression from this use case to others. Shows the land-and-expand opportunity.",
+        "example": "Start: Real-time segmentation → Expand: Predictive CLV modeling → Advanced: AI-powered next-best-action; Alt path: Add paid media optimization → Add marketing mix modeling"
+      }
+    },
+    "painPoints": {
+      "_description": "Add 3-5 pain points. Each should be a real, measurable business problem.",
+      "title": {
+        "ai_prompt": "Clear, specific pain point title that resonates with the target persona",
+        "example": "Customer data scattered across 15+ disconnected systems"
+      },
+      "severity": {
+        "ai_prompt": "Use: Critical (business-stopping), High (significant impact), Medium (friction), Low (nice-to-fix)",
+        "human_guidance": "Be calibrated - not everything is Critical"
+      },
+      "frequency": {
+        "ai_prompt": "How common is this pain? Very Common (80%+), Common (50-80%), Occasional (20-50%), Rare (<20%)",
+        "human_guidance": "Base on real market knowledge or research"
+      },
+      "description": {
+        "ai_prompt": "2-3 sentences describing the pain in business terms. Include quantified impact.",
+        "example": "Customer data is fragmented across CRM, e-commerce, POS, loyalty, and service systems with no unified view. Marketing can't target effectively, service agents lack context, and analytics teams spend 80% of time on data prep instead of insights."
+      },
+      "impactedMetrics": {
+        "ai_prompt": "Which business metrics suffer due to this pain? List 3-5 specific KPIs.",
+        "example": "Customer lifetime value; Marketing ROI; Customer satisfaction (NPS); Campaign response rates; Time-to-insight for analytics"
+      },
+      "signalsVerbatims": {
+        "ai_prompt": "What would a customer say that indicates they have this pain? Direct quotes or signals.",
+        "example": "\"We have 5 different definitions of 'active customer'\"; \"Marketing doesn't trust the data from operations\"; \"It takes 3 weeks to answer a simple question about customer behavior\"; \"We're flying blind on customer preferences\""
+      }
+    },
+    "demos": {
+      "_description": "Add 2-4 demos. Include variety: interactive demos, videos, code samples.",
+      "displayName": {
+        "ai_prompt": "Clear, descriptive name for the demo",
+        "example": "Customer 360 Interactive Dashboard Demo"
+      },
+      "demoType": {
+        "ai_prompt": "Use values from _reference.demoTypes",
+        "human_guidance": "Match the actual format of the resource"
+      },
+      "url": {
+        "ai_prompt": "Working URL to the demo. Use placeholder if not available.",
+        "human_guidance": "Verify URLs work before importing"
+      },
+      "description": {
+        "ai_prompt": "What the viewer will see/learn. Include duration if video.",
+        "example": "5-minute interactive walkthrough showing real-time customer profile updates, segment creation, and AI-powered recommendations"
+      }
+    },
+    "accelerators": {
+      "_description": "Add 2-4 accelerators. Include at least one of each type: CODE, FRAMEWORK, GUIDE.",
+      "accelerator_type": {
+        "ai_prompt": "Use: ACC-CODE (quickstarts, code), ACC-FRAMEWORK (playbooks, methodologies), ACC-GUIDE (docs, how-tos)",
+        "human_guidance": "Required field - determines categorization"
+      },
+      "asset_type": {
+        "ai_prompt": "Specific type of asset (e.g., Quickstart, Implementation Guide, Architecture Pattern)",
+        "human_guidance": "More specific than accelerator_type"
+      },
+      "name": {
+        "ai_prompt": "Descriptive name for the accelerator",
+        "example": "Customer 360 Quickstart: From Raw Data to Unified Profiles"
+      },
+      "description": {
+        "ai_prompt": "What the accelerator contains and how it helps. Include scope and time savings.",
+        "example": "Step-by-step implementation guide with production-ready code for building a Customer 360 on Snowflake. Includes data models, transformation logic, and sample Streamlit app. Reduces implementation time from months to weeks."
+      },
+      "url": {
+        "ai_prompt": "Working URL to the resource. Prefer quickstarts.snowflake.com for code assets.",
+        "human_guidance": "Verify URL before importing"
+      }
+    },
+    "journeys": {
+      "_description": "Add 1-2 journeys for primary personas. Each MUST have exactly 5 stages with ALL fields completed.",
+      "persona_name": {
+        "ai_prompt": "Must match a persona name from your personas array exactly",
+        "human_guidance": "Link journeys to defined personas"
+      },
+      "journey_name": {
+        "ai_prompt": "Descriptive name for the journey",
+        "example": "Customer Data Unification Journey for CMO"
+      },
+      "description": {
+        "ai_prompt": "Overview of the journey arc - from initial challenge to successful outcome",
+        "example": "The CMO's journey from fragmented customer data and ineffective marketing to unified customer intelligence and data-driven personalization at scale"
+      },
+      "stages": {
+        "_description": "EXACTLY 5 stages required. ALL fields must be completed for each stage.",
+        "stage_1": {
+          "name": "Awareness & Problem Recognition",
+          "description": "Persona becomes aware of the problem and its business impact",
+          "typical_duration": "1-4 weeks"
+        },
+        "stage_2": {
+          "name": "Research & Evaluation",
+          "description": "Persona researches solutions and evaluates options",
+          "typical_duration": "2-8 weeks"
+        },
+        "stage_3": {
+          "name": "Decision & Planning",
+          "description": "Persona makes selection decision and plans implementation",
+          "typical_duration": "2-6 weeks"
+        },
+        "stage_4": {
+          "name": "Implementation & Adoption",
+          "description": "Solution is implemented and users are onboarded",
+          "typical_duration": "4-16 weeks"
+        },
+        "stage_5": {
+          "name": "Optimization & Expansion",
+          "description": "Solution is optimized and expanded to additional use cases",
+          "typical_duration": "Ongoing"
+        }
+      }
+    },
+    "stories": {
+      "_description": "Add 2-3 COMPREHENSIVE customer stories. These should be detailed and compelling.",
+      "_quality_note": "Stories are critical for credibility. Invest time to make them detailed and specific.",
+      "_uniqueness_note": "⚠️ Each solution should have UNIQUE stories. Do NOT copy the same stories across multiple solutions unless that's genuinely all you have.",
+      "title": {
+        "ai_prompt": "Compelling outcome-focused headline that captures the transformation",
+        "example": "Fortune 500 Retailer Transforms Customer Experience with Unified Data Platform, Boosts ROI 125%"
+      },
+      "customerName": {
+        "ai_prompt": "Real company name if permitted, otherwise descriptive (e.g., 'Fortune 500 Retailer', 'Top 10 Global Bank')",
+        "human_guidance": "Check legal approval for named references. Descriptive names should indicate scale."
+      },
+      "anonymized": {
+        "ai_prompt": "Set true if customer name is disguised",
+        "human_guidance": "Use true for most stories unless explicitly approved"
+      },
+      "industry": {
+        "ai_prompt": "Customer's industry - should match or relate to the solution industry",
+        "example": "Retail & Consumer Goods"
+      },
+      "companySize": {
+        "ai_prompt": "Description of company scale to establish credibility",
+        "example": "$15B annual revenue, 2,000+ stores across 40 states, 50M+ loyalty members"
+      },
+      "businessChallenges": {
+        "ai_prompt": "MINIMUM 200 CHARACTERS. Describe 3-5 specific challenges BEFORE Snowflake with quantified impact. Include failed previous approaches if relevant.",
+        "min_length": "200 characters",
+        "example": "Customer data was fragmented across 15+ systems including Salesforce, Shopify, Oracle POS, and a legacy loyalty platform. Marketing teams waited 3+ weeks for customer insights, resulting in stale, generic campaigns. The company estimated $25M in lost revenue annually from inability to personalize at scale. Previous attempts to build a unified customer data warehouse with traditional ETL tools failed after 18 months and $3M invested due to complexity and performance issues."
+      },
+      "solutionApproach": {
+        "ai_prompt": "3-5 sentences explaining HOW they implemented Snowflake. Include products used, integration approach, timeline, and key decisions.",
+        "example": "The company selected Snowflake as their unified customer data platform, leveraging Dynamic Tables for real-time data transformation and Cortex AI for predictive modeling. They integrated all 15 data sources within 4 months using Snowpipe for streaming ingestion and Fivetran for batch sources. The team built a Customer 360 application using Streamlit in Snowflake, giving marketing self-service access to unified customer profiles and AI-powered segment recommendations."
+      },
+      "narrative": {
+        "ai_prompt": "MINIMUM 300 CHARACTERS. Tell the full transformation story in 5-8 sentences. Start with 'before' state, describe the journey, highlight turning points, end with current state and future.",
+        "min_length": "300 characters",
+        "example": "Before Snowflake, the retailer was flying blind on customer preferences. Marketing relied on month-old data, campaigns felt generic, and true personalization was a pipe dream. The turning point came when the CEO challenged the team to achieve Amazon-level personalization within 12 months. Within 90 days of launching their Customer 360 on Snowflake, the first AI-powered campaign delivered 3x the engagement of their best previous campaign. Marketing went from running 10 campaigns per quarter to 100+, each precisely targeted to micro-segments. Service agents now see complete customer history in real-time, reducing call times by 40% and improving CSAT scores. The platform has become the foundation for all customer-facing initiatives, and the company is now exploring data collaboration with key retail partners using Snowflake Data Clean Rooms to unlock new revenue streams."
+      },
+      "outcomes": {
+        "ai_prompt": "5-7 QUANTIFIED results with before/after comparisons and timeline. Mix technical and business metrics.",
+        "example": "Campaign ROI: 2x → 4.5x (125% improvement within 6 months); Customer acquisition cost: $85 → $55 (35% reduction); Time-to-insight: 3 weeks → 3 hours; Customer profile completeness: 40% → 96%; Personalized campaign volume: 10/quarter → 100+/quarter; First-year marketing efficiency savings: $8.5M; Customer retention: +18% YoY; Service call duration: -40%"
+      },
+      "quotable": {
+        "ai_prompt": "A compelling customer quote (real or representative) that captures the impact",
+        "example": "\"Snowflake didn't just give us better data - it transformed how we think about our customers. For the first time, we can see and serve each customer as an individual, not a segment. That's been a game-changer for our business.\" - VP of Customer Analytics"
+      },
+      "lessonsLearned": {
+        "ai_prompt": "2-3 key takeaways from the implementation that others can learn from",
+        "example": "Start with a high-value use case to prove ROI quickly and build momentum; Invest in data quality early - garbage in, garbage out; Executive sponsorship is critical for cross-functional data initiatives that require organizational change"
+      }
+    },
+    "additionalAssets": {
+      "_description": "Add 3-5 supporting resources. Mix of content types.",
+      "name": {
+        "ai_prompt": "Descriptive name for the asset",
+        "example": "Customer 360 Reference Architecture Deep Dive"
+      },
+      "type": {
+        "ai_prompt": "Use values from _reference.assetTypes",
+        "human_guidance": "Match the actual format of the resource"
+      },
+      "url": {
+        "ai_prompt": "Working URL to the resource",
+        "human_guidance": "Verify URLs work before importing"
+      },
+      "description": {
+        "ai_prompt": "What the audience will learn or gain from this resource",
+        "example": "30-minute deep dive video into the technical architecture for building Customer 360 on Snowflake, including data modeling patterns and ML pipeline design"
+      }
+    }
+  },
+  "solution": {
+    "_instructions": "Complete ALL positioning fields with specific, actionable content. No placeholders. Fields are ordered to match workbench tabs.",
+    "positioning": {
+      "name": "[REPLACE] Enter your solution name - e.g., 'Customer 360 Intelligence Platform'",
+      "industryId": "[REPLACE with IND-XXX from _reference.industries]",
+      "maturityLevel": "[REPLACE with L1/L2/L3 from _reference.maturityLevels]",
+      "description": "[REPLACE] 2-4 sentences describing what the solution does, the problem it solves, and why it matters to the target industry",
+      "valueProposition": "[REPLACE] Quantified business value: revenue increase %, cost reduction %, time savings with specific numbers",
+      "industryPov": "[REPLACE] Snowflake's strategic perspective on this industry challenge - market trends, opportunity, unique positioning",
+      "coexistStrategy": "[REPLACE] How Snowflake integrates with existing systems without rip-and-replace",
+      "replaceStrategy": "[REPLACE] Legacy systems/approaches Snowflake can consolidate or replace",
+      "rationalizeStrategy": "[REPLACE] How Snowflake simplifies and consolidates the data stack",
+      "platformCapabilities": "[REPLACE] Snowflake platform features used - use official product terminology",
+      "snowflakeProducts": "[REPLACE] Specific Snowflake products: Cortex AI, Snowpark ML, Streamlit, Native Apps, etc.",
+      "typicalIntegrations": "[REPLACE] 5-10 third-party systems commonly integrated - include vendor names",
+      "businessChallenges": "[REPLACE] Top 3-5 business challenges addressed - be specific and quantifiable (semicolon-separated)",
+      "successMetrics": "[REPLACE] 5-7 KPIs customers track - mix of technical and business metrics (semicolon-separated)",
+      "differentiators": "[REPLACE] 4-6 unique Snowflake advantages vs alternatives (semicolon-separated)",
+      "platformCompetitors": "[REPLACE] Primary competitive alternatives customers evaluate",
+      "snowflakeAdvantage": "[REPLACE] Why Snowflake wins - TCO, simplicity, performance, collaboration"
+    }
+  },
+  "personas": [
+    {
+      "_instructions": "⚠️ PRIMARY PERSONA - MUST have solution_context AND industry_perspectives filled!",
+      "persona_name": "[REPLACE with name from _reference.corePersonas, e.g., 'Chief Marketing Officer']",
+      "primary": true,
+      "solution_context": {
+        "_warning": "⚠️ ALL fields below are REQUIRED - do NOT leave empty!",
+        "core_problem": "[REPLACE] Specific, measurable problem - e.g., 'Customer data across 15+ systems takes 3 weeks to consolidate'",
+        "what_we_solve_for": "[REPLACE] Tangible outcome - e.g., 'Real-time unified customer profile with <1 second latency'",
+        "jobs_to_be_done": "[REPLACE] 3-5 tasks - e.g., 'Build segments in minutes; Analyze campaigns in real-time; Share insights securely'",
+        "measuring_success": "[REPLACE] KPIs - e.g., 'Profile completeness >95%; Segment creation <1 hour; Campaign ROI +30%'"
+      },
+      "industry_perspectives": [
+        {
+          "_instructions": "ONE industry perspective for THIS SOLUTION'S INDUSTRY ONLY. The industry_id MUST match your solution.positioning.industryId",
+          "industry_id": "[REPLACE - MUST match solution industryId exactly, e.g., 'IND-RET' if solution targets retail]",
+          "role_influence": "[REPLACE] How this persona specifically operates in THIS industry - e.g., 'In retail, the CDO drives customer data unification across POS, e-commerce, and loyalty to enable omnichannel personalization'",
+          "responsibilities": "[REPLACE] Duties specific to THIS industry - e.g., 'Own customer data strategy across all channels; Ensure CCPA/state privacy compliance; Enable marketing data access while protecting PII'",
+          "top_concerns": "[REPLACE] Challenges specific to THIS industry - e.g., 'Customer data fragmented across channels; Rising privacy regulations; Real-time personalization at scale; Competition from digital-native brands'",
+          "goals_kpis": "[REPLACE] Metrics specific to THIS industry - e.g., 'Customer 360 profile completeness >95%; Cross-channel attribution accuracy; Data freshness <1 hour'"
+        }
+      ]
+    },
+    {
+      "_instructions": "⚠️ SECONDARY PERSONA - MUST have solution_context filled (NOT empty!)",
+      "persona_name": "[REPLACE with name from _reference.corePersonas, e.g., 'Data Architect']",
+      "primary": false,
+      "solution_context": {
+        "_warning": "⚠️ ALL fields below are REQUIRED - do NOT leave empty!",
+        "core_problem": "[REPLACE] Specific problem - e.g., 'Complex data pipelines require 40+ hours/week maintenance'",
+        "what_we_solve_for": "[REPLACE] Value delivered - e.g., 'Simplified architecture reducing maintenance by 60%'",
+        "jobs_to_be_done": "[REPLACE] Tasks - e.g., 'Design scalable schemas; Optimize queries; Ensure governance'",
+        "measuring_success": "[REPLACE] Metrics - e.g., 'Query performance; Data freshness; Schema adoption'"
+      },
+      "industry_perspectives": []
+    },
+    {
+      "_instructions": "⚠️ CUSTOM PERSONA - not in core list. ALL fields including solution_context REQUIRED!",
+      "persona_name": "[REPLACE] Custom Persona Name - e.g., 'E-commerce Platform Manager'",
+      "is_custom": true,
+      "primary": false,
+      "persona_type": "[REPLACE with: Executive Buyer, Decision Maker, Practitioner, or End User / Customer]",
+      "solution_context": {
+        "_warning": "⚠️ ALL fields below are REQUIRED - do NOT leave empty!",
+        "core_problem": "[REPLACE] Problem - e.g., 'Platform integration gaps cause checkout failures'",
+        "what_we_solve_for": "[REPLACE] Value - e.g., 'Unified platform data reducing checkout errors by 40%'",
+        "jobs_to_be_done": "[REPLACE] Tasks - e.g., 'Monitor platform health; Integrate vendors; Optimize checkout'",
+        "measuring_success": "[REPLACE] Metrics - e.g., 'Checkout completion rate; Integration uptime; Cart abandonment'"
+      },
+      "custom_fields": {
+        "role_description": "[REPLACE] Full description of this custom persona's role (2-3 sentences)",
+        "key_responsibilities": "[REPLACE] 5-7 key responsibilities for this persona",
+        "decision_factors": "[REPLACE] What influences their purchasing decisions",
+        "icon_name": "[REPLACE with Lucide icon name, e.g., 'ShoppingCart', 'User', 'Building']"
+      },
+      "industry_perspectives": []
+    }
+  ],
+  "useCases": [
+    {
+      "_instructions": "EXAMPLE USE CASE - DELETE AND REPLACE with your actual use cases. Need 2-5 use cases.",
+      "name": "[EXAMPLE] Real-Time Customer Segmentation",
+      "maturityLevel": "L3 Foundational",
+      "description": "[EXAMPLE] Enable marketing teams to build sophisticated customer segments using ML-powered lookalike modeling and real-time behavioral signals. Reduces segment creation from weeks to minutes while improving targeting accuracy.",
+      "intendedOutcomes": "[EXAMPLE] Increase campaign response rates; Reduce customer acquisition cost; Enable real-time personalization; Improve cross-sell conversion",
+      "successMetrics": "[EXAMPLE] Segment creation time <30 minutes; Campaign ROAS >4x; Customer targeting accuracy >85%; A/B test velocity >10 tests/week",
+      "typicalIntegrations": "[EXAMPLE] Salesforce Marketing Cloud; Adobe Campaign; Braze; Google Ads; Meta Ads",
+      "openingHook": "[EXAMPLE] What if you could identify your highest-value customers and reach them with personalized offers in real-time, before your competitors do?",
+      "discoveryQuestions": "[EXAMPLE] How long does it take to build a new customer segment?; What percentage of segments use real-time data?; How do you measure targeting effectiveness?; What's your customer acquisition cost?",
+      "quantifiedOutcomes": "[EXAMPLE] Segment creation: 3 weeks → 30 minutes; Campaign ROAS: 2x → 5x; CAC: -35%; Email open rates: +45%",
+      "customerStory": "[EXAMPLE] A leading retailer reduced segment creation from 3 weeks to 30 minutes and saw 45% increase in email engagement with a 35% reduction in customer acquisition cost.",
+      "expandPaths": "[EXAMPLE] Start: Real-time segmentation → Expand: Predictive CLV → Advanced: AI next-best-action"
+    },
+    {
+      "_instructions": "SECOND USE CASE - DELETE AND REPLACE",
+      "name": "[EXAMPLE] Predictive Customer Churn Prevention",
+      "maturityLevel": "L2 Validated",
+      "description": "[EXAMPLE] Identify at-risk customers before they churn using ML models trained on behavioral, transactional, and engagement data. Enable proactive retention campaigns.",
+      "intendedOutcomes": "[EXAMPLE] Reduce customer churn rate; Increase customer retention; Improve CLV; Enable proactive outreach",
+      "successMetrics": "[EXAMPLE] Churn prediction accuracy >80%; Retention campaign conversion >15%; Churn rate reduction >25%; False positive rate <20%",
+      "typicalIntegrations": "[EXAMPLE] CRM systems; Customer service platforms; Marketing automation; Transaction systems",
+      "openingHook": "[EXAMPLE] What if you knew which customers were about to leave 60 days before they churned?",
+      "discoveryQuestions": "[EXAMPLE] What's your current churn rate?; How do you identify at-risk customers today?; What's the cost of losing a customer?; Do you have proactive retention programs?",
+      "quantifiedOutcomes": "[EXAMPLE] Churn reduction: -25%; Retention campaign success: +40%; Customer save rate: 3x improvement",
+      "customerStory": "[EXAMPLE] A subscription business reduced churn by 25% in 6 months by identifying at-risk customers 60 days in advance and running targeted retention campaigns.",
+      "expandPaths": "[EXAMPLE] Start: Churn prediction → Expand: CLV modeling → Advanced: Dynamic pricing and offers"
+    }
+  ],
+  "painPoints": [
+    {
+      "_instructions": "EXAMPLE PAIN POINT - DELETE AND REPLACE. Need 3-5 pain points.",
+      "title": "[EXAMPLE] Customer data scattered across 15+ disconnected systems",
+      "severity": "Critical",
+      "frequency": "Very Common",
+      "description": "[EXAMPLE] Customer data is fragmented across CRM, e-commerce, POS, loyalty, and service systems with no unified view. Marketing can't target effectively, service agents lack context, and analytics teams spend 80% of time on data prep.",
+      "impactedMetrics": "[EXAMPLE] Customer lifetime value; Marketing ROI; NPS/CSAT; Campaign response rates; Time-to-insight",
+      "signalsVerbatims": "[EXAMPLE] \"We have 5 different definitions of 'active customer'\"; \"Marketing doesn't trust operations data\"; \"It takes 3 weeks to answer simple customer questions\""
+    },
+    {
+      "_instructions": "SECOND PAIN POINT - DELETE AND REPLACE",
+      "title": "[EXAMPLE] Unable to personalize customer experiences at scale",
+      "severity": "High",
+      "frequency": "Very Common",
+      "description": "[EXAMPLE] Marketing relies on broad segments and batch processing, resulting in generic campaigns. Real-time personalization is impossible without unified customer data and ML capabilities.",
+      "impactedMetrics": "[EXAMPLE] Campaign response rates; Conversion rates; Customer acquisition cost; Marketing ROI",
+      "signalsVerbatims": "[EXAMPLE] \"Our campaigns feel generic - competitors are more targeted\"; \"By the time we act on data it's already stale\"; \"We can't do real-time offers\""
+    },
+    {
+      "_instructions": "THIRD PAIN POINT - DELETE AND REPLACE",
+      "title": "[EXAMPLE] Manual data integration taking months per new source",
+      "severity": "High",
+      "frequency": "Common",
+      "description": "[EXAMPLE] Point-to-point integrations require 3-6 months of engineering work per new data source. The data team backlog is 12+ months and growing. Business can't move at the speed required.",
+      "impactedMetrics": "[EXAMPLE] Time-to-value for new data; Engineering capacity; Data freshness; Innovation velocity",
+      "signalsVerbatims": "[EXAMPLE] \"We're 18 months backlogged on data requests\"; \"Every new integration is a 6-month project\"; \"The business has given up asking for data\""
+    }
+  ],
+  "demos": [
+    {
+      "_instructions": "EXAMPLE DEMO - DELETE AND REPLACE. Include 2-4 demos of different types.",
+      "displayName": "[EXAMPLE] Customer 360 Interactive Dashboard Demo",
+      "demoType": "Demo/Walkthrough",
+      "url": "https://app.snowflake.com/demo/customer-360",
+      "description": "[EXAMPLE] 5-minute interactive walkthrough showing real-time customer profile updates, segment creation, and AI-powered recommendations"
+    },
+    {
+      "_instructions": "SECOND DEMO - DELETE AND REPLACE",
+      "displayName": "[EXAMPLE] Real-Time Segmentation Video Demo",
+      "demoType": "Video",
+      "url": "https://youtube.com/watch?v=REPLACE",
+      "description": "[EXAMPLE] 8-minute recorded demo showing the end-to-end workflow for creating ML-powered customer segments in Snowflake"
+    },
+    {
+      "_instructions": "THIRD DEMO - DELETE AND REPLACE",
+      "displayName": "[EXAMPLE] Customer Analytics Streamlit App",
+      "demoType": "Streamlit App",
+      "url": "https://app.snowflake.com/streamlit/customer-analytics",
+      "description": "[EXAMPLE] Interactive Streamlit app for exploring customer segments, cohorts, and behavioral patterns with real-time filtering"
+    },
+    {
+      "_instructions": "FOURTH DEMO - DELETE AND REPLACE",
+      "displayName": "[EXAMPLE] Customer 360 Implementation Notebook",
+      "demoType": "Notebook",
+      "url": "https://github.com/snowflake/customer-360-notebook",
+      "description": "[EXAMPLE] Jupyter notebook with complete code for building customer profiles, running ML models, and visualizing results"
+    }
+  ],
+  "accelerators": [
+    {
+      "_instructions": "CODE ACCELERATOR - DELETE AND REPLACE. Include at least 1 of each type.",
+      "accelerator_type": "ACC-CODE",
+      "asset_type": "Quickstart",
+      "name": "[EXAMPLE] Customer 360 Quickstart: From Raw Data to Unified Profiles",
+      "description": "[EXAMPLE] Step-by-step implementation guide with production-ready code for building Customer 360 on Snowflake. Includes data models, transformation logic, and sample Streamlit app. Reduces implementation from months to weeks.",
+      "url": "https://quickstarts.snowflake.com/guide/customer_360_quickstart"
+    },
+    {
+      "_instructions": "FRAMEWORK ACCELERATOR - DELETE AND REPLACE",
+      "accelerator_type": "ACC-FRAMEWORK",
+      "asset_type": "Implementation Playbook",
+      "name": "[EXAMPLE] Customer Data Platform Implementation Playbook",
+      "description": "[EXAMPLE] Comprehensive methodology for implementing a CDP on Snowflake, including project plan templates, stakeholder management, and change management guidance. Based on 20+ successful implementations.",
+      "url": "https://www.snowflake.com/guides/cdp-implementation-playbook"
+    },
+    {
+      "_instructions": "GUIDE ACCELERATOR - DELETE AND REPLACE",
+      "accelerator_type": "ACC-GUIDE",
+      "asset_type": "Architecture Pattern",
+      "name": "[EXAMPLE] Customer 360 Reference Architecture Guide",
+      "description": "[EXAMPLE] Detailed architecture documentation covering data modeling patterns, integration approaches, ML pipeline design, and security best practices for building Customer 360 solutions.",
+      "url": "https://docs.snowflake.com/guides/customer-360-architecture"
+    },
+    {
+      "_instructions": "ADDITIONAL CODE ACCELERATOR - DELETE AND REPLACE",
+      "accelerator_type": "ACC-CODE",
+      "asset_type": "Code Sample",
+      "name": "[EXAMPLE] Customer Segmentation ML Models",
+      "description": "[EXAMPLE] Pre-built Snowpark ML models for RFM segmentation, propensity scoring, and CLV prediction. Includes training notebooks and deployment scripts.",
+      "url": "https://github.com/snowflake/customer-segmentation-ml"
+    }
+  ],
+  "platformFeatures": [
+    {
+      "_instructions": "PLATFORM FEATURE - Links to Snowflake platform features used by this solution. Use exact names from the _reference.platformFeatures list when possible. Unrecognized features will be flagged for admin review.",
+      "feature_name": "[REPLACE with exact feature name, e.g., 'Dynamic Tables']",
+      "usage_notes": "[REPLACE] How this feature is used in the solution",
+      "is_primary": true
+    },
+    {
+      "_instructions": "Add more features as needed. is_primary=true for core features, false for supporting features.",
+      "feature_name": "[EXAMPLE] Cortex AI",
+      "usage_notes": "[EXAMPLE] Powers ML-based customer segmentation and churn prediction models",
+      "is_primary": true
+    },
+    {
+      "_instructions": "Supporting feature example",
+      "feature_name": "[EXAMPLE] Snowpipe Streaming",
+      "usage_notes": "[EXAMPLE] Real-time ingestion of customer events from web and mobile",
+      "is_primary": false
+    }
+  ],
+  "journeys": [
+    {
+      "_instructions": "PERSONA JOURNEY - Must have EXACTLY 5 stages with ALL fields completed. Replace persona_name with your actual persona. Keep the detailed examples as a reference for quality.",
+      "persona_name": "[REPLACE with persona from your personas array - must match exactly, e.g., 'Chief Data Officer']",
+      "journey_name": "[REPLACE] Customer Data Unification Journey for CDO",
+      "description": "[REPLACE] The CDO's journey from fragmented customer data across 15+ systems to a unified Customer 360 platform that enables real-time personalization, AI-powered insights, and secure data collaboration with partners.",
+      "stages": [
+        {
+          "_stage_description": "STAGE 1: AWARENESS & PROBLEM RECOGNITION - The persona becomes aware of the problem and its business impact",
+          "step_order": 1,
+          "step_touchpoint": "Executive Business Review during annual planning reveals the true cost of customer data fragmentation - board asks why competitors are winning on personalization",
+          "moment_that_matters": "Shocking realization that customer data is scattered across 15+ disconnected systems (Salesforce, Shopify, Oracle POS, legacy loyalty platform, 6 marketing tools) with no unified view - and this is costing $25M+ annually in lost marketing effectiveness and customer churn",
+          "moment_of_insight": "Competitor analysis reveals that leading digital-native brands achieve 3x better personalization and 40% lower CAC through unified customer data platforms - we're fighting with one hand tied behind our back",
+          "moment_of_action": "Champion a Customer 360 initiative with C-suite sponsorship; Assemble cross-functional team (Marketing, IT, Data, Analytics); Issue RFI to 5 data platform vendors including Snowflake, Databricks, and traditional CDP vendors",
+          "system_tool": "Current fragmented state: Salesforce CRM, Shopify e-commerce, Oracle POS, legacy loyalty system (2008), Marketo, Braze, Google Analytics, Adobe Analytics, 6 data warehouses and marts",
+          "emotion_motivation": "Frustrated by years of failed data integration projects; Embarrassed that competitors outperform on customer experience; Motivated by CEO mandate to 'fix the data problem once and for all'; Career pressure to deliver transformation",
+          "success_metric_kpi": "Complete data landscape audit documenting all 15+ systems; Identify top 10 customer data sources by business value; Build preliminary business case showing $25M annual impact; Secure executive sponsorship and $2M budget approval",
+          "demo_visual": "Current state architecture diagram showing data silos, redundant pipelines, and integration complexity; Heat map of data quality issues by system; Competitor benchmarking on personalization capabilities"
+        },
+        {
+          "_stage_description": "STAGE 2: RESEARCH & EVALUATION - The persona researches solutions and evaluates options",
+          "step_order": 2,
+          "step_touchpoint": "Vendor evaluation deep dive - Snowflake technical team demonstrates how Customer 360 can be built in weeks not years, with live demo using anonymized company data",
+          "moment_that_matters": "Discovery that Snowflake can unify ALL customer data sources without the complex ETL nightmare of previous attempts - Dynamic Tables automatically keep data fresh, and Cortex AI enables ML-powered segmentation without a separate ML platform",
+          "moment_of_insight": "Three game-changers emerge: (1) Zero-copy data sharing eliminates data movement complexity; (2) Cortex ML enables predictive models directly in the data warehouse; (3) Consumption-based pricing means we pay for what we use, not massive upfront licenses",
+          "moment_of_action": "Negotiate 30-day POC with Snowflake using real data from top 3 sources (Salesforce, Shopify, POS); Build detailed 24-month ROI model with finance team; Create change management plan for marketing team adoption",
+          "system_tool": "Snowflake Free Trial account; POC environment with anonymized customer data from 3 sources; Fivetran trial for data ingestion; dbt Cloud for transformation development",
+          "emotion_motivation": "Excited by the technical elegance and simplicity; Cautiously optimistic that this time will be different; Nervous about organizational change management; Energized by clear path to value",
+          "success_metric_kpi": "Complete POC in 3 weeks showing unified profiles from 3 sources; Demonstrate 95% identity resolution accuracy; Build ROI model showing 18-month payback; Get CFO sign-off on business case; Complete vendor contract negotiation",
+          "demo_visual": "Future state architecture diagram showing Snowflake as unified platform; POC demo environment with real customer profiles; Comparison matrix: Snowflake vs. Databricks vs. traditional CDP; ROI model walkthrough"
+        },
+        {
+          "_stage_description": "STAGE 3: DECISION & PLANNING - The persona makes selection decision and plans implementation",
+          "step_order": 3,
+          "step_touchpoint": "Implementation kickoff - first 5 data sources go live in production within 30 days; Marketing team gets hands-on training and starts building their first unified segments",
+          "moment_that_matters": "First unified customer profiles created in production after just 4 weeks - marketing team immediately identifies customer segments they've never seen before, sparking dozens of new campaign ideas",
+          "moment_of_insight": "Two surprises: (1) Data quality issues are worse than expected in legacy systems - but now we can see and fix them; (2) Data pipelines are 10x simpler than the old ETL approach - engineers are actually enjoying the work",
+          "moment_of_action": "Accelerate remaining 10 data source integrations; Stand up data governance team to address quality issues; Begin identity resolution fine-tuning; Launch marketing team enablement program with weekly office hours",
+          "system_tool": "Snowflake production environment (Enterprise edition); Virtual Warehouses sized for workloads; Snowpipe for real-time streaming; Dynamic Tables for incremental processing; Fivetran connectors for SaaS sources; dbt for transformation layer",
+          "emotion_motivation": "Relief that the project is actually working; Pride in the team's rapid progress; Anxiety about scaling to full production; Excitement as marketing team 'gets it' and starts innovating",
+          "success_metric_kpi": "All 15 data sources integrated within 90 days; 92% customer identity match rate achieved; Marketing team completes training (50+ users); First 10 unified segments created; Data quality score improves from 65% to 85%",
+          "demo_visual": "Data pipeline monitoring dashboard showing all integrations; Customer profile completeness trending chart; Segment builder interface demo; Identity resolution match rate dashboard; Data quality scorecard by source"
+        },
+        {
+          "_stage_description": "STAGE 4: IMPLEMENTATION & ADOPTION - Solution is implemented and users are onboarded",
+          "step_order": 4,
+          "step_touchpoint": "Production launch celebration - Customer 360 goes live for all marketing campaigns; First AI-powered personalization campaign launches to 2M customers",
+          "moment_that_matters": "The first Cortex AI-powered campaign delivers 47% higher engagement and 35% higher conversion than the control group using traditional segmentation - proof that the investment is paying off",
+          "moment_of_insight": "The speed of iteration fundamentally changes how marketing operates - what used to take 3 weeks now takes 3 hours; ML predictions for churn are 85% accurate, enabling proactive retention; Marketing is no longer waiting on IT for every request",
+          "moment_of_action": "Scale AI-powered personalization to all email and push campaigns; Deploy real-time trigger-based personalization for web and app; Launch churn prediction model with automatic retention workflows; Begin Customer Service 360 view project",
+          "system_tool": "Snowflake Cortex ML for predictive models (churn, CLV, propensity); Streamlit in Snowflake for self-service analytics and segment builder; Braze integration for campaign activation; Salesforce integration for service agent view; Tableau for executive dashboards",
+          "emotion_motivation": "Proud of what the team has accomplished together; Eager to show ROI to the board; Building confidence in data-driven decision making; Excited about possibilities for service and commerce",
+          "success_metric_kpi": "47% lift in campaign engagement vs control; 35% improvement in conversion rates; 96% customer profile completeness; Segment creation time: 3 weeks → 3 hours; 10x increase in personalized campaigns (10/month → 100/month); Marketing team NPS on data tools: +45",
+          "demo_visual": "Campaign performance dashboard showing AI vs. control results; Real-time Customer 360 profile viewer; Cortex ML model performance metrics; Segment builder with ML-powered lookalike audiences; Executive ROI dashboard"
+        },
+        {
+          "_stage_description": "STAGE 5: OPTIMIZATION & EXPANSION - Solution is optimized and expanded to additional use cases",
+          "step_order": 5,
+          "step_touchpoint": "Board presentation 12 months after launch - Customer 360 delivers $12M in measurable value, 2x the original business case projection; Board approves expansion to retail partners",
+          "moment_that_matters": "Customer 360 has become THE strategic platform for all customer-facing initiatives - marketing, service, commerce, and product teams all depend on it; ROI exceeds expectations by 2x and continues to grow",
+          "moment_of_insight": "Platform value extends far beyond the original marketing use case: Service agents resolve issues 40% faster with full customer context; Product team uses customer data for feature prioritization; Data Clean Room with top CPG partner generates $2M in new co-marketing revenue",
+          "moment_of_action": "Expand personalization to all channels (web, mobile, in-store kiosks, call center); Deploy next-best-action recommendation engine; Launch Data Clean Room partnerships with 3 major CPG brands; Begin Customer Data Marketplace evaluation",
+          "system_tool": "Snowflake Native Apps for partner data products; Data Clean Rooms for privacy-safe collaboration with retailers and CPG brands; Horizon Governance for data access policies and compliance; Snowflake Marketplace for third-party data enrichment",
+          "emotion_motivation": "Confident and empowered - we've proven what data can do; Recognized internally as the transformation leader; Fielding calls from peers at other companies wanting to learn; Looking for the next frontier (AI agents, real-time personalization)",
+          "success_metric_kpi": "35% reduction in customer acquisition cost ($85 → $55); 25% improvement in customer lifetime value; $12M measurable annual value (marketing efficiency + incremental revenue); 3 active Data Clean Room partnerships generating $2M+ revenue; NPS improvement from 32 to 58; Named to CDO Magazine Top 50",
+          "demo_visual": "Executive ROI dashboard showing $12M value creation; Multi-channel personalization architecture; Partner Data Clean Room demo; Customer journey orchestration flow; Future roadmap presentation"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "_instructions": "CUSTOMER STORY 1 - COMPREHENSIVE & DETAILED. Delete and replace with real content. Min 200 chars for challenges, 300 chars for narrative.",
+      "title": "[EXAMPLE] Fortune 500 Retailer Transforms Customer Experience with Unified Data Platform",
+      "customerName": "[EXAMPLE] Fortune 500 Retailer",
+      "anonymized": true,
+      "industry": "[EXAMPLE] Retail & Consumer Goods",
+      "companySize": "[EXAMPLE] $15B annual revenue, 2,000+ stores across 40 states, 50M+ loyalty members",
+      "businessChallenges": "[EXAMPLE - DETAILED] Customer data was fragmented across 15+ systems including Salesforce CRM, Shopify e-commerce, Oracle POS, and a legacy loyalty platform built in 2008. Marketing teams waited 3+ weeks for customer insights, resulting in stale campaigns that felt generic to customers. The company estimated $25M in lost revenue annually from inability to personalize at scale. Previous attempts to build a customer data warehouse with traditional ETL tools failed after 18 months and $3M invested due to complexity and performance issues with the legacy architecture.",
+      "solutionApproach": "[EXAMPLE] The company selected Snowflake as their unified customer data platform after a competitive evaluation against Databricks and Google BigQuery. They leveraged Dynamic Tables for real-time data transformation and Cortex AI for predictive modeling. All 15 data sources were integrated within 4 months using Snowpipe for streaming ingestion and Fivetran for batch sources. The team built a Customer 360 application using Streamlit in Snowflake, giving marketing self-service access to unified customer profiles and AI-powered segment recommendations.",
+      "narrative": "[EXAMPLE - COMPREHENSIVE] Before Snowflake, the retailer was flying blind on customer preferences. Marketing relied on month-old data exports, campaigns felt generic, and true personalization was a pipe dream that competing digital-native brands were achieving. The turning point came when the CEO challenged the data team to achieve Amazon-level personalization within 12 months or risk losing market share. Within 90 days of launching their Customer 360 on Snowflake, the first AI-powered campaign delivered 3x the engagement of their best previous campaign. Marketing went from running 10 campaigns per quarter to 100+, each precisely targeted to micro-segments based on real-time behavioral signals. Service agents now see complete customer history in real-time, reducing call times by 40% and improving CSAT scores by 25 points. The platform has become the foundation for all customer-facing initiatives, and the company is now exploring data collaboration with key CPG partners using Snowflake Data Clean Rooms to unlock new co-marketing revenue streams.",
+      "outcomes": "[EXAMPLE] Campaign ROI: 2x → 4.5x (125% improvement within 6 months); Customer acquisition cost: $85 → $55 (35% reduction); Time-to-insight: 3 weeks → 3 hours; Customer profile completeness: 40% → 96%; Personalized campaign volume: 10/quarter → 100+/quarter; First-year marketing efficiency savings: $8.5M; Customer retention: +18% YoY; Service call duration: -40%; Customer satisfaction (NPS): +25 points",
+      "quotable": "[EXAMPLE] \"Snowflake didn't just give us better data - it transformed how we think about our customers. For the first time, we can see and serve each customer as an individual, not a segment. That's been a game-changer for our business and our stock price.\" - VP of Customer Analytics",
+      "lessonsLearned": "[EXAMPLE] Start with a high-value use case (customer segmentation) to prove ROI quickly and build executive support; Invest in data quality and identity resolution early - garbage in, garbage out; Executive sponsorship from the CMO was critical for getting marketing and IT to collaborate effectively"
+    },
+    {
+      "_instructions": "CUSTOMER STORY 2 - DELETE AND REPLACE with another comprehensive story",
+      "title": "[EXAMPLE] Top 10 Global Bank Reduces Fraud Losses 40% with Real-Time ML",
+      "customerName": "[EXAMPLE] Top 10 Global Bank",
+      "anonymized": true,
+      "industry": "[EXAMPLE] Financial Services",
+      "companySize": "[EXAMPLE] $500B+ in assets, 40M+ customers, processing 10M+ transactions daily",
+      "businessChallenges": "[EXAMPLE - DETAILED] The bank's fraud detection system was batch-based, running overnight on a legacy Teradata system. By the time fraud was detected, money was often already gone. False positive rates exceeded 15%, blocking legitimate transactions and frustrating customers. The fraud team was drowning in alerts, able to investigate only 20% of flagged transactions. Annual fraud losses exceeded $200M, and the bank was losing customers to fintechs with better real-time authorization experiences.",
+      "solutionApproach": "[EXAMPLE] The bank migrated fraud detection to Snowflake, leveraging Snowpark for real-time ML model inference and Dynamic Tables for streaming feature engineering. They deployed ensemble models combining rules-based detection with ML-powered anomaly detection. The system now scores transactions in under 100ms, with models retrained daily on the latest fraud patterns.",
+      "narrative": "[EXAMPLE - COMPREHENSIVE] The bank had been fighting fraud with one hand tied behind its back. Their overnight batch system meant fraudsters had a 12+ hour head start. The CISO knew they needed real-time detection but previous attempts to build streaming infrastructure had failed. Snowflake's unified platform changed the game - they could run ML inference on streaming data without building separate infrastructure. The pilot on credit card transactions showed 40% better fraud detection in the first month. More importantly, false positives dropped by 60%, improving customer experience. The fraud team went from drowning in alerts to focusing on sophisticated fraud rings. The system has prevented $80M+ in fraud in the first year, and the bank is now expanding to account takeover detection and anti-money laundering.",
+      "outcomes": "[EXAMPLE] Fraud detection rate: 65% → 92%; False positive rate: 15% → 6%; Transaction scoring latency: overnight → <100ms; Fraud losses: $200M → $120M annually; Customer friction from false declines: -60%; Fraud analyst productivity: 3x more cases investigated; First-year prevented fraud: $80M+",
+      "quotable": "[EXAMPLE] \"We went from fighting yesterday's fraud to stopping it in real-time. Snowflake gave us the speed and ML capabilities we needed without the complexity of managing streaming infrastructure.\" - Chief Information Security Officer",
+      "lessonsLearned": "[EXAMPLE] Real-time doesn't have to mean complex - Snowflake's architecture simplified what we thought would be a multi-year project; Feature engineering is 80% of the ML work - invest in getting that right; Start with one transaction type, prove it works, then expand"
+    },
+    {
+      "_instructions": "CUSTOMER STORY 3 - DELETE AND REPLACE with another comprehensive story",
+      "title": "[EXAMPLE] Healthcare System Improves Patient Outcomes 20% with Unified Clinical Data",
+      "customerName": "[EXAMPLE] Top 20 Health System",
+      "anonymized": true,
+      "industry": "[EXAMPLE] Healthcare & Life Sciences",
+      "companySize": "[EXAMPLE] 25 hospitals, 400+ clinics, 8M patient lives, $12B annual revenue",
+      "businessChallenges": "[EXAMPLE - DETAILED] Patient data was siloed across Epic (inpatient), Cerner (ambulatory), and dozens of specialty systems with no unified view. Clinicians spent 45+ minutes per shift hunting for patient history across systems. Care transitions between facilities resulted in critical information gaps - 18% of patients were readmitted within 30 days. Quality reporting took 6+ weeks and was often inaccurate. The health system was penalized $15M annually for readmission rates and struggled to participate in value-based care contracts.",
+      "solutionApproach": "[EXAMPLE] The health system built a Clinical Data Platform on Snowflake, integrating Epic, Cerner, lab systems, imaging, and claims data using Healthcare Data Cloud connectors. They leveraged Cortex AI to build risk stratification models for sepsis, readmission, and deterioration. Streamlit apps gave clinicians real-time access to unified patient views at the point of care.",
+      "narrative": "[EXAMPLE - COMPREHENSIVE] For years, clinicians at this health system operated with incomplete information. A patient's history at one hospital was invisible at another. Critical lab results from outside facilities weren't available when needed. The turning point came when a preventable adverse event made national news. The CMO championed a Patient 360 initiative with board support. Within 6 months of deploying on Snowflake, every clinician could see complete patient history in real-time. The AI-powered early warning system now identifies at-risk patients 48 hours before deterioration. Readmissions dropped from 18% to 12%, saving $25M in penalties and improving patient outcomes. The platform has become essential infrastructure - when Epic had an outage, clinicians could still access patient data through Snowflake. The health system is now a reference customer helping other systems transform.",
+      "outcomes": "[EXAMPLE] Readmission rate: 18% → 12% (saving $25M in CMS penalties); Time to access patient history: 45 min → instant; Early sepsis detection improvement: +35%; Clinician satisfaction with data tools: +40 points; Quality report generation: 6 weeks → 2 days; Risk adjustment accuracy: +15%; Successfully entered 3 new value-based care contracts",
+      "quotable": "[EXAMPLE] \"For the first time in my career, I have complete patient information when I need it. That's not just efficiency - it's lives saved. We caught a sepsis case 36 hours earlier because of the AI alerts.\" - Chief Medical Information Officer",
+      "lessonsLearned": "[EXAMPLE] Clinician adoption is everything - involve them early in design and iterate based on feedback; Data quality in healthcare is a journey - start with most critical data elements; The AI models are only as good as the data governance behind them"
+    }
+  ],
+  "additionalAssets": [
+    {
+      "_instructions": "ADDITIONAL ASSET - DELETE AND REPLACE. Include 3-5 supporting resources.",
+      "name": "[EXAMPLE] Customer 360 Reference Architecture Deep Dive",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=REPLACE",
+      "description": "[EXAMPLE] 30-minute technical deep dive into the architecture for building Customer 360 on Snowflake, including data modeling patterns, ML pipeline design, and integration approaches"
+    },
+    {
+      "_instructions": "SECOND ASSET - DELETE AND REPLACE",
+      "name": "[EXAMPLE] Building a Modern Customer Data Platform on Snowflake",
+      "type": "White Paper",
+      "url": "https://www.snowflake.com/resource/cdp-whitepaper",
+      "description": "[EXAMPLE] Comprehensive guide to building a CDP on Snowflake, covering architecture options, implementation best practices, and ROI analysis"
+    },
+    {
+      "_instructions": "THIRD ASSET - DELETE AND REPLACE",
+      "name": "[EXAMPLE] Customer Analytics Blog Series",
+      "type": "Blog Post",
+      "url": "https://www.snowflake.com/blog/customer-analytics-series",
+      "description": "[EXAMPLE] 5-part blog series covering customer segmentation, churn prediction, CLV modeling, and personalization using Snowflake and Cortex AI"
+    },
+    {
+      "_instructions": "FOURTH ASSET - DELETE AND REPLACE",
+      "name": "[EXAMPLE] Customer 360 Solution Partner Showcase",
+      "type": "Partner Resource",
+      "url": "https://www.snowflake.com/partners/customer-360",
+      "description": "[EXAMPLE] Overview of Snowflake partners specializing in Customer 360 implementations, including SI capabilities and accelerators"
+    },
+    {
+      "_instructions": "FIFTH ASSET - DELETE AND REPLACE",
+      "name": "[EXAMPLE] Customer Data Webinar: From Silos to 360",
+      "type": "Webinar",
+      "url": "https://www.snowflake.com/webinar/customer-360",
+      "description": "[EXAMPLE] On-demand webinar featuring customer success story and live demo of building customer segments in Snowflake"
+    }
+  ]
+}
